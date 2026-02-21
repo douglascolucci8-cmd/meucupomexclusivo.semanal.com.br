@@ -1,0 +1,1 @@
+# meucupomexclusivo.semanal.com.br
